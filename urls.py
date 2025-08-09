@@ -1,0 +1,6 @@
+BASE_URL = "https://stellarburgers.nomoreparties.site"
+REGISTER = "/api/auth/register"
+LOGIN = "/api/auth/login"
+DELETE = "/api/auth/user"
+ING = "/api/ingredients"
+ORDER = "/api/orders"
